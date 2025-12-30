@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Luna-48</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <header>
+      <h1>Luna-48</h1>
+      <div class="controls">
+        <div class="score">Score: <span id="score">0</span></div>
+        <button id="restart" aria-label="Restart game">Restart</button>
+      </div>
+    </header>
+
+    <div id="message" class="message hidden"></div>
+
+    <div class="board-container">
+      <div id="grid" class="grid" aria-label="2048 board" role="application"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
